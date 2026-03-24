@@ -1,16 +1,19 @@
-## Hi there 👋
+# Konstantin Grandl
 
-<!--
-**konstantin-andreas-grandl/konstantin-andreas-grandl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.Sc. Biotechnologie & Angewandte Ökologie  
+Focus: Biodiversity, GIS & ecological data analysis  
 
-Here are some ideas to get you started:
+## About me
+I work at the intersection of ecology, data analysis, and applied conservation.  
+My main interest is understanding how biodiversity responds to land-use and environmental change.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- R (data analysis, visualization)
+- GIS (QGIS / ArcGIS)
+- Ecological field methods
+- Scientific communication
+
+## Current focus
+- Biodiversity data analysis in R
+- Spatial analysis of land-use systems
+- Applied conservation research
